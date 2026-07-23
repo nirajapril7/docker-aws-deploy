@@ -19,7 +19,7 @@ public class HelloApi {
     public ResponseEntity<Map<String, String>> hello() {
         return ResponseEntity.ok(
                 Map.of(
-                        "message", "Hello from Grand Calvin Server",
+                        "message", "Hello from Grand Calvin Server !!",
                         "version", "1.0.0",
                         "student", studentId
                 )
